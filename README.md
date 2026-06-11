@@ -52,8 +52,8 @@
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![H2](https://img.shields.io/badge/-H2-005C8A?style=for-the-badge&logo=h2&logoColor=white)
 
-### ☁️ DevOps & Hosting
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+### ☁️ Build Tool & Hosting
+![Gradle](https://img.shields.io/badge/-Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
 ![Maven](https://img.shields.io/badge/-Maven-007396?style=for-the-badge&logo=apache-maven&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Render](https://img.shields.io/badge/-Render-2EC4B6?style=for-the-badge&logo=render&logoColor=white)
