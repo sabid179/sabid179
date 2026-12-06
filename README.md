@@ -1,86 +1,142 @@
-<h1 align="center">Hi 👋, I'm Md. Rakibul Islam Sabid</h1>
-<h3 align="center">CSE Student • Competitive Programmer • Backend Developer</h3>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Md. Rakibul Islam Sabid - Competitive Programmer, Full-Stack & Mobile App Developer"/>
+</p>
+
+<h1 align="center">Hey there! I'm Sabid 👋</h1>
 
 <p align="center">
-  I build scalable backend systems with secure authentication, automated API documentation, and solve algorithmic problems with clean, efficient code.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=B69CFF&center=true&vCenter=true&width=700&lines=Competitive+Programmer;Full-Stack+Developer;Mobile+App+Developer;Open+to+Remote+Internship+%2F+Junior+Roles" alt="Typing introduction"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sabid179">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github">
+  <i>Solving problems. Building products. Shipping clean code.</i>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-rakibul-islam-sabid-a84711273/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=55B8FF"/>
   </a>
   <a href="https://codeforces.com/profile/sparse_brainer">
-    <img src="https://img.shields.io/badge/Codeforces-sparse__brainer-orange?style=for-the-badge&logo=codeforces">
+    <img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB"/>
   </a>
-</p>  
+  <a href="mailto:md.rakibulislamsabid179@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=B69CFF"/>
+  </a>
+</p>
 
 ---
 
-## 🛠 Tech Stack
+## 👨‍💻 About Me
 
-### 💻 Languages
-![C](https://img.shields.io/badge/-C-555?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+I'm a CSE student at **United International University** who loves solving algorithmic problems and turning ideas into complete products, from the database to the mobile screen.
 
-### 🌐 Frontend
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+- 🧩 Competitive programmer on Codeforces, focused on clean and efficient solutions.
+- 🌐 Full-stack developer building secure REST APIs, web dashboards and mobile apps.
+- 📱 Shipping a full product: **mobile app + API + admin dashboard** with JWT/OAuth2 auth.
+- 🐳 Self-hosting with **Docker, Nginx and a VPS**.
+- 🚀 Looking for **remote internship / junior full-stack roles**.
 
-### ⚙️ Backend
-![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/-Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST%20API-00AEEF?style=for-the-badge)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+## 🧰 Tech Stack
 
-### 🔐 Security & API Documentation
-![Spring Security](https://img.shields.io/badge/-Spring%20Security-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![OAuth2](https://img.shields.io/badge/-OAuth2-3E6B8F?style=for-the-badge&logo=oauth&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-4B3F72?style=for-the-badge)
-![Swagger](https://img.shields.io/badge/-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,ts,js,php&theme=dark" alt="Languages"/>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,django,postgres,mysql,docker,nginx,gradle,maven&theme=dark" alt="Backend and DevOps"/>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,vite,react&theme=dark" alt="Web"/>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,react&theme=dark" alt="Tools and mobile"/>
+</p>
 
-### 🗄 Databases
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![H2](https://img.shields.io/badge/-H2-005C8A?style=for-the-badge&logo=h2&logoColor=white)
+## 🔭 Currently Exploring
 
-### ☁️ Build Tool & Hosting
-![Gradle](https://img.shields.io/badge/-Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Maven](https://img.shields.io/badge/-Maven-007396?style=for-the-badge&logo=apache-maven&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Render](https://img.shields.io/badge/-Render-2EC4B6?style=for-the-badge&logo=render&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Algorithms-6554C0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Open_Source-4267B2?style=for-the-badge&logo=opensourceinitiative&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+</p>
 
-### 💻 Tools & IDEs
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![PyCharm](https://img.shields.io/badge/-PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
-![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## 🚀 Featured Projects
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 📊 GitHub Overview
-![Profile Views](https://komarev.com/ghpvc/?username=sabid179&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/sabid179?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/sabid179?affiliations=OWNER&style=for-the-badge)
+<h3>📱 TODO: Latest Project Name</h3>
 
----
+<b>Mobile app + API + admin dashboard.</b>
 
-## 📈 Contribution Graph
+<p>Full-stack platform with JWT/OAuth2 auth, PostgreSQL with Flyway migrations, and self-hosted deployment on a VPS.</p>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sabid179&theme=tokyo-night)
+<code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code> <code>React Native</code>
 
----
+</td>
+<td width="50%" valign="top">
 
-## 📫 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-rakibul-islam-sabid-a84711273/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:md.rakibulislamsabid179@gmail.com)
+<h3>🏁 beatCode</h3>
+
+<b>Compete. Submit. Get judged.</b>
+
+<p>A competitive programming platform with contests and automated judging.</p>
+
+<code>Java</code> <code>Spring Boot</code>
+
+<a href="https://github.com/sabid179/TODO-REPO">View repository →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>📂 Dropit</h3>
+
+<b>Collaborative file sharing, organized in boxes.</b>
+
+<p>A web app where users share and manage files through shared boxes.</p>
+
+<code>Django</code> <code>MySQL</code>
+
+<a href="https://github.com/sabid179/Dropit-Collaborative-File-Sharing">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🔒 Auth &amp; Password Security Demo</h3>
+
+<b>Two-login security demo site.</b>
+
+<p>Demonstrates authentication flows and password security practices.</p>
+
+<code>React</code> <code>Spring Boot</code> <code>H2</code>
+
+<a href="https://github.com/sabid179/TODO-REPO">View repository →</a>
+
+</td>
+</tr>
+</table>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sabid179&show_icons=true&theme=tokyonight&hide_border=true&title_color=b69cff&icon_color=55b8ff" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabid179&layout=compact&theme=tokyonight&hide_border=true&title_color=b69cff" />
+</p>
+
+## 💜 Contribution Graph
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/9B7BFF/sabid179" width="100%" alt="Purple GitHub contribution graph"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sabid179&style=for-the-badge&label=PROFILE+VIEWS&color=6554C0" />
+</p>
+
+<p align="center">
+  <i>Thanks for stopping by. Open to collaboration and opportunities. 💜</i>
+</p>
