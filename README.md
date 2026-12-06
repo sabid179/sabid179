@@ -131,8 +131,12 @@ I'm a CSE student at **United International University** who loves solving algor
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sabid179&show_icons=true&theme=tokyonight&hide_border=true&title_color=b69cff&icon_color=55b8ff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabid179&layout=compact&theme=tokyonight&hide_border=true&title_color=b69cff" />
+  <img src="https://streak-stats.demolab.com?user=sabid179&theme=tokyonight&hide_border=true&ring=B69CFF&fire=55B8FF&currStreakLabel=B69CFF" alt="GitHub streak stats"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/sabid179?style=for-the-badge&logo=github&color=6554C0&labelColor=0D1117"/>
+  <img src="https://img.shields.io/github/stars/sabid179?style=for-the-badge&logo=github&color=6554C0&labelColor=0D1117"/>
 </p>
 
 ## 💜 Contribution Graph
