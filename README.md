@@ -141,12 +141,6 @@ CSE student at **United International University**, bridging algorithmic problem
   <img src="https://img.shields.io/github/stars/sabid179?style=for-the-badge&logo=github&color=6554C0&labelColor=0D1117"/>
 </p>
 
-## 💜 Contribution Graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/9B7BFF/sabid179" width="100%" alt="Purple GitHub contribution graph"/>
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sabid179&style=for-the-badge&label=PROFILE+VIEWS&color=6554C0" />
 </p>
