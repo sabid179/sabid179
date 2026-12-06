@@ -31,15 +31,15 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science & Engineering undergraduate at **United International University**, specializing in full-stack architecture, cross-platform and native mobile engineering, and algorithmic problem-solving.
+CSE student at **United International University**, bridging algorithmic problem-solving with full-stack and mobile engineering.
 
-- 🧩 **Competitive Programming:** Solved **1,300+ algorithmic problems** across Codeforces, AtCoder, and VJudge. Competed as an onsite finalist at **ICPC Asia Dhaka Regional 2025** and **NCPC 2023**.
-- ⚙️ **Backend & Systems:** Designing robust, production-grade REST APIs using **Java 21, Spring Boot, Spring Security, and PostgreSQL**, with schema migrations via **Flyway** and RBAC/ACL authorization.
-- 🌐 **Frontend & Web:** Crafting type-safe, responsive dashboards with **React, Vite, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, and Zod**.
-- 📱 **Mobile Development:** Engineering production apps with **React Native (Expo, Expo Router, NativeWind, Zustand)** alongside foundational **Native Android (Java & XML)** development.
-- 🐳 **DevOps & Infrastructure:** Deploying and managing containerized services on **self-hosted Linux VPS** environments using **Docker Compose, Nginx reverse proxies, and CI/CD pipelines**.
-- 🏆 **Project Recognition:** **2nd Runner-Up, UIU CSE Project Show** for *beatCode*, a unified competitive programming and judging platform.
-- 🚀 **Availability:** Open to **remote full-stack, backend, or mobile engineering roles / internships**.
+- 🧩 **Competitive Programming:** 1,300+ problems solved (Codeforces, AtCoder, VJudge) · Finalist at **ICPC Dhaka Regional 2025** & **NCPC 2023**.
+- ⚙️ **Backend:** Production REST APIs with **Java 21, Spring Boot, Spring Security, PostgreSQL, Flyway**, and RBAC/ACL security.
+- 🌐 **Frontend:** Type-safe, modular interfaces via **React, Vite, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query**, and **Zod**.
+- 📱 **Mobile:** Production cross-platform apps using **React Native & Expo (Router, NativeWind, Zustand)**, plus **Native Android (Java/XML)**.
+- 🐳 **DevOps:** Self-hosted deployments with **Docker Compose, Nginx reverse proxy**, and Linux VPS environments.
+- 🏆 **Recognition:** **2nd Runner-Up**, UIU CSE Project Show (*beatCode*).
+- 🚀 **Open to:** Remote full-stack, backend, or mobile engineering roles / internships.
 
 ## 🧰 Tech Stack
 
