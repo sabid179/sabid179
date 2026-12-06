@@ -31,14 +31,15 @@
 
 ## 👨‍💻 About Me
 
-I'm a CSE student at **United International University** who loves solving algorithmic problems and turning ideas into complete products, from the database to the mobile screen.
+I'm a Computer Science & Engineering undergraduate at **United International University**, specializing in full-stack architecture, cross-platform and native mobile engineering, and algorithmic problem-solving.
 
-- 🧩 Competitive programmer on Codeforces, focused on clean and efficient solutions.
-- 🏆 **2nd Runner-Up, Project Show**, for beatCode, a unified competitive programming platform.
-- 🌐 Full-stack developer building secure REST APIs, web dashboards and mobile apps.
-- 🔐 Authentication and access control with **JWT, OAuth2, RBAC and ACLs**.
-- 🐳 Self-hosting with **Docker, Nginx and a VPS**.
-- 🚀 Looking for **remote internship / junior full-stack roles**.
+- 🧩 **Competitive Programming:** Solved **1,300+ algorithmic problems** across Codeforces, AtCoder, and VJudge. Competed as an onsite finalist at **ICPC Asia Dhaka Regional 2025** and **NCPC 2023**.
+- ⚙️ **Backend & Systems:** Designing robust, production-grade REST APIs using **Java 21, Spring Boot, Spring Security, and PostgreSQL**, with schema migrations via **Flyway** and RBAC/ACL authorization.
+- 🌐 **Frontend & Web:** Crafting type-safe, responsive dashboards with **React, Vite, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, and Zod**.
+- 📱 **Mobile Development:** Engineering production apps with **React Native (Expo, Expo Router, NativeWind, Zustand)** alongside foundational **Native Android (Java & XML)** development.
+- 🐳 **DevOps & Infrastructure:** Deploying and managing containerized services on **self-hosted Linux VPS** environments using **Docker Compose, Nginx reverse proxies, and CI/CD pipelines**.
+- 🏆 **Project Recognition:** **2nd Runner-Up, UIU CSE Project Show** for *beatCode*, a unified competitive programming and judging platform.
+- 🚀 **Availability:** Open to **remote full-stack, backend, or mobile engineering roles / internships**.
 
 ## 🧰 Tech Stack
 
