@@ -13,6 +13,9 @@
 </p>
 
 <p align="center">
+  <a href="https://sabid.pro">
+    <img src="https://img.shields.io/badge/Portfolio-sabid.pro-6554C0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
   <a href="https://www.linkedin.com/in/md-rakibul-islam-sabid-a84711273/">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=55B8FF"/>
   </a>
@@ -31,8 +34,9 @@
 I'm a CSE student at **United International University** who loves solving algorithmic problems and turning ideas into complete products, from the database to the mobile screen.
 
 - 🧩 Competitive programmer on Codeforces, focused on clean and efficient solutions.
+- 🏆 **2nd Runner-Up, Project Show**, for beatCode, a unified competitive programming platform.
 - 🌐 Full-stack developer building secure REST APIs, web dashboards and mobile apps.
-- 📱 Shipping a full product: **mobile app + API + admin dashboard** with JWT/OAuth2 auth.
+- 🔐 Authentication and access control with **JWT, OAuth2, RBAC and ACLs**.
 - 🐳 Self-hosting with **Docker, Nginx and a VPS**.
 - 🚀 Looking for **remote internship / junior full-stack roles**.
 
@@ -67,26 +71,28 @@ I'm a CSE student at **United International University** who loves solving algor
 <tr>
 <td width="50%" valign="top">
 
-<h3>📱 TODO: Latest Project Name</h3>
+<h3>🏁 beatCode</h3>
 
-<b>Mobile app + API + admin dashboard.</b>
+<b>Competitive Programming Platform · 🥉 2nd Runner-Up, Project Show</b>
 
-<p>Full-stack platform with JWT/OAuth2 auth, PostgreSQL with Flyway migrations, and self-hosted deployment on a VPS.</p>
+<p>A unified competitive programming platform combining Codeforces, HackerRank, VJudge and Polygon features, with AI-driven additions. Stateless authentication and RBAC via Spring Security and JWT.</p>
 
-<code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code> <code>React Native</code>
+<code>Java</code> <code>Spring Boot</code> <code>React.js</code> <code>H2</code> <code>PostgreSQL</code>
+
+<a href="https://github.com/sabid179/TODO-BEATCODE-REPO">Code →</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🏁 beatCode</h3>
+<h3>🎟️ Eventora</h3>
 
-<b>Compete. Submit. Get judged.</b>
+<b>Event Management Platform</b>
 
-<p>A competitive programming platform with contests and automated judging.</p>
+<p>Admins approve events, organizers manage them, and volunteers register to take part. Includes cryptographically signed QR tickets for one-tap check-in.</p>
 
-<code>Java</code> <code>Spring Boot</code>
+<code>PHP</code> <code>MySQL</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
 
-<a href="https://github.com/sabid179/TODO-REPO">View repository →</a>
+<a href="https://github.com/saif-kabir-sadi/Eventora">Code →</a>
 
 </td>
 </tr>
@@ -95,30 +101,36 @@ I'm a CSE student at **United International University** who loves solving algor
 
 <h3>📂 Dropit</h3>
 
-<b>Collaborative file sharing, organized in boxes.</b>
+<b>Collaborative File Sharing Platform</b>
 
-<p>A web app where users share and manage files through shared boxes.</p>
+<p>Multi-user box architecture with granular access control lists. Secure upload pipeline with MIME-type checks, quotas and expiring cryptographic links.</p>
 
-<code>Django</code> <code>MySQL</code>
+<code>Python</code> <code>Django</code> <code>PostgreSQL</code> <code>MySQL</code> <code>ACL</code>
 
-<a href="https://github.com/sabid179/Dropit-Collaborative-File-Sharing">View repository →</a>
+<a href="https://github.com/sabid179/Dropit-Collaborative-File-Sharing">Code →</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🔒 Auth &amp; Password Security Demo</h3>
+<h3>🧭 TourDibo</h3>
 
-<b>Two-login security demo site.</b>
+<b>Tour Management System</b>
 
-<p>Demonstrates authentication flows and password security practices.</p>
+<p>A tour agency platform for launching tours, assigning guides and opening public registration, backed by a normalized MySQL schema with ACID compliance.</p>
 
-<code>React</code> <code>Spring Boot</code> <code>H2</code>
+<code>Python</code> <code>Django</code> <code>MySQL</code> <code>DBMS</code> <code>HTML</code>
 
-<a href="https://github.com/sabid179/TODO-REPO">View repository →</a>
+<a href="https://github.com/sabid179/TODO-TOURDIBO-REPO">Code →</a>
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <a href="https://sabid.pro">
+    <img src="https://img.shields.io/badge/See_all_projects_on_sabid.pro-→-B69CFF?style=for-the-badge"/>
+  </a>
+</p>
 
 ## 📊 GitHub Stats
 
