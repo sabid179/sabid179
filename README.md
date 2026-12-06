@@ -75,11 +75,11 @@ I'm a CSE student at **United International University** who loves solving algor
 
 <b>Competitive Programming Platform · 🥉 2nd Runner-Up, Project Show</b>
 
-<p>A unified competitive programming platform combining Codeforces, HackerRank, VJudge and Polygon features, with AI-driven additions. Stateless authentication and RBAC via Spring Security and JWT.</p>
+<p>A unified competitive programming platform combining Codeforces, HackerRank, VJudge and Polygon features. Stateless authentication and RBAC via Spring Security and JWT.</p>
 
 <code>Java</code> <code>Spring Boot</code> <code>React.js</code> <code>H2</code> <code>PostgreSQL</code>
 
-<a href="https://github.com/sabid179/TODO-BEATCODE-REPO">Code →</a>
+<a href="https://github.com/sabid179/beatcode-backend">Code →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -120,7 +120,7 @@ I'm a CSE student at **United International University** who loves solving algor
 
 <code>Python</code> <code>Django</code> <code>MySQL</code> <code>DBMS</code> <code>HTML</code>
 
-<a href="https://github.com/sabid179/TODO-TOURDIBO-REPO">Code →</a>
+<a href="https://github.com/sabid179/tour-dibo">Code →</a>
 
 </td>
 </tr>
